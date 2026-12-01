@@ -1,0 +1,23 @@
+# camp listing manifest — descriptive content for your plugin's page.
+# Edit freely and commit; camp ingests this file at each tagged release.
+# Schema: https://camp-registry.org/schema/listing.schema.json
+name: report_ldapaccounts
+summary: This plugin displays a report page and matches user accounts in Moodle with an LDAP
+description: |
+  The plugin knowes two modes:
+  1. List and find accounts that are on Moodle but not in LDAP, optional add an action
+     e.g. suspend the absent account.
+  2. Query the LDAP and create new accounts in Moodle when the user does not yet exist.
+labels:
+  # Required disclosure labels — pick all that apply (RFC §4.7):
+  #   fully-free | freemium | paid-service | external-account
+  #   donation-supported | commercial-support-available
+  #   requires-core-patch (needs modifications to Moodle core to work)
+  - fully-free
+  - external-account
+# screenshots:
+#   - path: .camp/screenshots/overview.png
+#     caption: Main view
+links:
+#   docs: https://…
+  issues: https://github.com/srobotta/moodle-report_ldapaccounts/issues
